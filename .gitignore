@@ -5,4 +5,4 @@ __pycache__/
 .env
 model/model_*.pkl
 requirements_full.txt
-model/model_backup.pkl
+model/model_backup.pkl.gradio/ 
