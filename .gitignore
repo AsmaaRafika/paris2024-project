@@ -6,3 +6,7 @@ __pycache__/
 model/model_*.pkl
 requirements_full.txt
 model/model_backup.pkl.gradio/ 
+.gradio/ 
+model/model_backup.pkl 
+model/model_compressed.pkl 
+requirements_full.txt 
