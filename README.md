@@ -46,7 +46,7 @@ Les filtres globaux (pays, sport, type de médaille) mettent à jour les onglets
 
 Un sweep W&B de 12 runs (Random Forest) donne au mieux 0,868.
 
-### Limites (à lire)
+### Limites 
 
 1. **Les scores sont optimistes.** Avec un split par groupes (pays + discipline jamais vus à l'entraînement), le ROC-AUC tombe à **0,613** (Random Forest) et **0,600** (régression logistique). Les coéquipiers ont presque toujours le même résultat : le modèle reconnaît surtout des équipes déjà vues.
 2. **Le sweep récompense la mémorisation** : les meilleurs scores viennent des arbres les plus profonds.
