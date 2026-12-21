@@ -10,3 +10,4 @@ model/model_backup.pkl.gradio/
 model/model_backup.pkl 
 model/model_compressed.pkl 
 requirements_full.txt 
+record/ 
