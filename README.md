@@ -6,12 +6,12 @@ avec un modèle de Machine Learning et un suivi MLOps via Weights & Biases.
 
 ## Liens
 
-- Application en ligne : [LIEN GRADIO.LIVE] (lien temporaire, relancé pour la présentation)
+- Application en ligne : Lancer l'application : voir la section Installation (lien temporaire, relancé pour la présentation)
 - Projet W&B (entraînement) : https://forge.coreweave.com/wandb/meriemkhedir/paris2024-ml
 - Projet W&B (monitoring) : https://forge.coreweave.com/wandb/meriemkhedir/paris2024-monitoring
-- Vidéo de démonstration : [LIEN VIDÉO]
+- Vidéo de démonstration : https://drive.google.com/file/d/1Z3wnWgVa4Lf8AszfrQwDZZHTThp6ENUR/view?usp=sharing
 
-> Les projets W&B sont sur un serveur qui demande une connexion. Des captures sont dans `docs/`.
+>Le suivi W&B est présenté dans la vidéo de démonstration. Des captures sont dans `docs/`.
 
 ## Contenu de l'application
 
@@ -61,6 +61,8 @@ Un sweep W&B de 12 runs (Random Forest) donne au mieux 0,868.
 - **Monitoring :** chaque prédiction est loguée (probabilité, latence, entrées, feedback). Latence totale (prédiction + explication) d'environ 250 à 500 ms.
 
 Captures : `docs/runs.png`, `docs/sweep.png`, `docs/registry.png`, `docs/monitoring.png`.
+![Sweep](docs/sweep2.png)
+![Monitoring](docs/monitoring.png)
 
 ## Installation
 
